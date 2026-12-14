@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lumra21.vercel.app/sitemap.xml
+# Replace example.com with your actual live domain before uploading
+Sitemap: https://example.com/sitemap.xml
